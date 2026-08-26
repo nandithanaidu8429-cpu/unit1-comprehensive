@@ -1,1 +1,3 @@
 My 3rd file
+Informative Message
+Another Informative Message
